@@ -31,7 +31,7 @@ func main() {
 	// creates slice with the message for the client
 	// \r\n without these the client wont know if we finished sending the headers and the status
 	var message []byte = []byte("HTTP/1.1 200 OK\r\n\r\n")
-	_, err := connection.Write(message)
+	_, err = connection.Write(message)
 
 	if err != nil {
 		fmt.Println("Error writing to connection: ", err.Error())
