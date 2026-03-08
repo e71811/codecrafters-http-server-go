@@ -21,7 +21,6 @@ func main() {
 	}
 	// set up a var of connection type (holds the ip and the port and the pipe itself )
 	var connection net.Conn
-	var err error
 	// accepts get the connection of a client
 	// return 1. client 2. error
 	connection, err = l.Accept()
